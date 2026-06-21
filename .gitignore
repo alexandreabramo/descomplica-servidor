@@ -1,0 +1,11 @@
+# Trabalho / fontes — não vão pro site publicado
+_cand/
+*.docx
+ASSETS_DRIVE.md
+copy/
+# imagens de trabalho/backup (o site usa só foto_tati_hero.png)
+identidade/foto_tati_hero_orig.png
+identidade/foto_perfil_fundo_preto.png
+# OS
+Thumbs.db
+.DS_Store

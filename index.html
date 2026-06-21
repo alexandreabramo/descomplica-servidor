@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<script>document.documentElement.className='js'</script>
+<!-- ===== Meta Pixel — preencha o ID do Pixel da Tati abaixo ===== -->
+<script>
+  window.META_PIXEL_ID = ''; /* <-- COLOQUE AQUI o ID do Pixel (ex.: '123456789012345') e use o MESMO ID na Hotmart */
+  (function(){
+    if(!window.META_PIXEL_ID) return; // sem ID, não dispara nada (evita erro)
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', window.META_PIXEL_ID);
+    fbq('track', 'PageView');
+  })();
+</script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Direito do servidor de MG — ajuda de custo, GRS e progressão | Descomplica</title>
+<meta name="description" content="Servidor de Minas Gerais: descubra verbas que o Estado pode te dever (ajuda de custo, GRS, progressão), quanto dá pra cobrar dos últimos 5 anos e o caminho — de graça, por conta própria. Com a Tati Abramo, servidora há 20 anos e advogada." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F8F7F3;
+    --paper-2:#EDEBE3;
+    --ink:#191613;
+    --ink-soft:#574F46;
+    --pine:#1E3D31;
+    --pine-2:#2E5A47;
+    --brass:#A07C2C;
+    --brass-ink:#6E5410;
+    --line:rgba(26,22,19,.12);
+    --line-2:rgba(26,22,19,.07);
+    --shadow:0 24px 60px -28px rgba(26,22,19,.30);
+    --shadow-soft:0 18px 50px -30px rgba(26,22,19,.35);
+    --r:28px;
+    --ease:cubic-bezier(.32,.72,0,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:110px}
+  body{
+    font-family:"Plus Jakarta Sans",system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  /* film-grain overlay */
+  body::after{
+    content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.025;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  h1,h2,h3,.serif{font-family:"Fraunces",Georgia,serif;font-weight:500;letter-spacing:-.015em;line-height:1.05;text-wrap:balance}
+  p.lead,.tati p,.disc,details .ans,.step p,.pain-item p,.course .body p{text-wrap:pretty}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--pine-2);outline-offset:3px;border-radius:10px}
+  .caminho a:focus-visible,.final a:focus-visible{outline-color:#CFE0D5}
+  section{padding:clamp(72px,11vw,150px) 0}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid var(--line);border-radius:999px;
+    padding:7px 15px;font-size:11px;font-weight:600;
+    text-transform:uppercase;letter-spacing:.2em;color:var(--ink-soft);
+    background:rgba(255,255,255,.4);
+  }
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--pine-2)}
+  p.lead{font-size:clamp(17px,2vw,20px);color:var(--ink-soft);max-width:54ch}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:14px;
+    border-radius:999px;padding:14px 16px 14px 26px;
+    font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;border:none;
+    transition:transform .5s var(--ease),background .4s var(--ease),box-shadow .5s var(--ease);
+  }
+  .btn .ico{
+    width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;
+    transition:transform .5s var(--ease),background .4s var(--ease);
+  }
+  .btn .ico svg{width:15px;height:15px}
+  .btn-primary{background:var(--pine);color:#F7F3EA;box-shadow:0 14px 30px -14px rgba(30,61,49,.7)}
+  .btn-primary .ico{background:rgba(255,255,255,.14)}
+  .btn-primary:hover{background:var(--pine-2);transform:translateY(-2px)}
+  .btn-primary:hover .ico{transform:translate(3px,-1px) scale(1.06)}
+  .btn-primary:active{transform:scale(.98)}
+  .btn-ghost{background:transparent;color:var(--ink);padding-left:8px}
+  .btn-ghost .ico{background:rgba(26,22,19,.07)}
+  .btn-ghost:hover{transform:translateY(-2px)}
+  .btn-ghost:hover .ico{transform:translate(3px,-1px)}
+
+  /* ---------- Nav ---------- */
+  .nav{position:fixed;top:0;left:0;right:0;z-index:70;display:flex;justify-content:center;padding-top:18px}
+  .nav-inner{
+    display:flex;align-items:center;gap:28px;
+    background:rgba(251,247,239,.72);backdrop-filter:blur(18px);
+    border:1px solid var(--line);border-radius:999px;
+    padding:10px 10px 10px 24px;box-shadow:var(--shadow-soft);
+  }
+  .brand{font-family:"Fraunces",serif;font-weight:600;font-size:17px;letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .brand span{color:var(--pine-2)}
+  .nav-links{display:flex;gap:24px}
+  .nav-links a{color:var(--ink-soft);text-decoration:none;font-size:14px;font-weight:500;transition:color .3s var(--ease)}
+  .nav-links a:hover{color:var(--ink)}
+  .nav .btn{padding:11px 13px 11px 20px;font-size:14px}
+  .nav .btn .ico{width:30px;height:30px}
+  @media(max-width:860px){.nav-links{display:none}}
+
+  /* ---------- Hero ---------- */
+  .hero{padding-top:clamp(130px,18vw,190px);position:relative}
+  .hero::before{
+    content:"";position:absolute;top:-10%;right:-10%;width:60vw;height:60vw;max-width:760px;max-height:760px;
+    background:radial-gradient(circle at center,rgba(46,90,71,.10),transparent 62%);z-index:0;pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,72px);align-items:center;position:relative;z-index:1}
+  .hero h1{font-size:clamp(40px,6.6vw,78px);margin:22px 0}
+  .hero p.lead{margin-bottom:32px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .hero-trust{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px}
+  .chip{
+    display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:500;color:var(--ink-soft);
+    background:rgba(255,255,255,.55);border:1px solid var(--line-2);border-radius:999px;padding:8px 14px;
+  }
+  .chip b{color:var(--ink);font-weight:600}
+
+  /* photo double-bezel */
+  .portrait-shell{background:rgba(26,22,19,.05);border:1px solid var(--line);border-radius:34px;padding:8px;box-shadow:var(--shadow)}
+  .portrait{position:relative;border-radius:27px;overflow:hidden;background:#13110F;aspect-ratio:4/4.6}
+  .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+  .portrait-tag{
+    position:absolute;left:14px;right:14px;bottom:14px;
+    background:rgba(19,17,15,.62);backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px 16px;color:#F3EEE4;
+  }
+  .portrait-tag .nm{font-family:"Fraunces",serif;font-size:18px;font-weight:600}
+  .portrait-tag .rl{font-size:12.5px;color:#C9C1B2;margin-top:2px}
+
+  /* ---------- generic card / double-bezel ---------- */
+  .shell{border-radius:var(--r)}
+  .card{background:#FFFFFF;border:1px solid var(--line-2);border-radius:var(--r);box-shadow:0 12px 40px -26px rgba(26,22,19,.5);padding:30px}
+
+  /* ---------- Section heads ---------- */
+  .head{max-width:62ch}
+  .head h2{font-size:clamp(30px,4.4vw,52px);margin:18px 0}
+  .head.center{margin-inline:auto;text-align:center}
+
+  /* ---------- Pain ---------- */
+  .pain{background:var(--paper-2)}
+  .pain-list{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+  .pain-item{padding:26px;background:rgba(255,255,255,.6);border:1px solid var(--line-2);border-radius:22px}
+  .pain-item .k{font-family:"Fraunces",serif;font-size:19px;color:var(--pine);margin-bottom:8px}
+  .pain-item p{font-size:14.5px;color:var(--ink-soft)}
+  .pain-note{margin-top:34px;font-family:"Fraunces",serif;font-style:italic;font-size:clamp(19px,2.6vw,26px);color:var(--ink)}
+
+  /* ---------- Tati ---------- */
+  .tati-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,64px);align-items:center}
+  .tati p{font-size:clamp(16px,1.9vw,18.5px);color:var(--ink-soft);margin-bottom:18px;max-width:56ch}
+  .creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+
+  /* ---------- Caminho ---------- */
+  .caminho{background:var(--pine);color:#EFEADD;position:relative}
+  .caminho .eyebrow{border-color:rgba(255,255,255,.2);color:#CFC7B6;background:rgba(255,255,255,.05)}
+  .caminho .eyebrow .dot{background:#9DBBA9}
+  .caminho h2{color:#F6F1E6}
+  .caminho .lead{color:#C9C1B0}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:52px}
+  .step{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:26px;position:relative;transition:transform .6s var(--ease),background .4s var(--ease)}
+  .step:hover{transform:translateY(-6px);background:rgba(255,255,255,.08)}
+  .step .n{font-family:"Fraunces",serif;font-size:15px;color:#9DBBA9;border:1px solid rgba(157,187,169,.4);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;margin-bottom:20px}
+  .step h3{font-size:20px;color:#F6F1E6;margin-bottom:10px}
+  .step p{font-size:14px;color:#BDB4A3}
+  .step .free{display:inline-block;margin-top:12px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#1E3D31;background:#9DBBA9;border-radius:999px;padding:3px 10px}
+  .caminho-cta{margin-top:44px}
+
+  /* ---------- Vitrine ---------- */
+  .vit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
+  .course .card{display:flex;flex-direction:column;height:100%;padding:0;overflow:hidden}
+  .course .cap{aspect-ratio:1/1;background:var(--paper-2);overflow:hidden;border-bottom:1px solid var(--line-2)}
+  .course .cap img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+  .course:hover .cap img{transform:scale(1.05)}
+  .course .body{padding:26px;display:flex;flex-direction:column;flex:1}
+  .course .body h3{font-size:23px;margin-bottom:6px}
+  .course .who{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--brass-ink);margin-bottom:12px}
+  .course .body p{font-size:14.5px;color:var(--ink-soft);margin-bottom:20px;flex:1}
+  .incl{list-style:none;display:grid;gap:8px;margin:0 0 24px;padding-top:20px;border-top:1px solid var(--line-2)}
+  .incl li{font-size:13px;color:var(--ink);display:flex;gap:10px;align-items:flex-start}
+  .incl li::before{content:"";width:16px;height:16px;flex:none;margin-top:1px;border-radius:50%;background:rgba(46,90,71,.12);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232E5A47' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");background-size:11px;background-repeat:no-repeat;background-position:center}
+  .vit-note{text-align:center;margin-top:34px;font-size:13.5px;color:var(--ink-soft);max-width:60ch;margin-inline:auto}
+  .vit-note b{color:var(--ink)}
+
+  /* ---------- Urgency ---------- */
+  .urg .card{background:#FBF4E7;border:1px solid rgba(160,124,44,.22);box-shadow:0 16px 50px -30px rgba(160,124,44,.5);display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;padding:clamp(30px,4vw,52px)}
+  .urg-kicker{font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--brass-ink);margin-bottom:10px}
+  .urg .clock{font-family:"Fraunces",serif;font-size:clamp(54px,9vw,104px);color:var(--brass);line-height:1}
+  .urg h2{font-size:clamp(26px,3.6vw,40px);margin-bottom:16px}
+  .urg p{color:var(--ink-soft);max-width:60ch}
+
+  /* ---------- FAQ ---------- */
+  .faq{background:var(--paper-2)}
+  .faq-list{max-width:820px;margin:48px auto 0}
+  details{border-bottom:1px solid var(--line);padding:6px 0}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 4px;font-family:"Fraunces",serif;font-size:clamp(18px,2.3vw,22px);color:var(--ink)}
+  summary::-webkit-details-marker{display:none}
+  summary .plus{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .5s var(--ease),background .3s}
+  details[open] summary .plus{transform:rotate(45deg);background:var(--pine);color:#fff;border-color:var(--pine)}
+  details .ans{padding:0 4px 24px;color:var(--ink-soft);font-size:15.5px;max-width:70ch}
+
+  /* ---------- Final CTA ---------- */
+  .final{text-align:center}
+  .final .card{background:var(--pine);color:#F2EDE0;padding:clamp(48px,8vw,96px) 28px;border-radius:var(--r);border:none;box-shadow:0 30px 70px -40px rgba(30,61,49,.8)}
+  .final h2{color:#F6F1E6;font-size:clamp(30px,5vw,58px);margin-bottom:18px}
+  .final p{color:#C9C1B0;max-width:50ch;margin:0 auto 34px}
+  .final .btn-primary{background:#F2EDE0;color:var(--pine)}
+  .final .btn-primary .ico{background:rgba(30,61,49,.12)}
+  .final .btn-primary:hover{background:#fff}
+
+  /* ---------- Footer ---------- */
+  footer{padding:60px 0 50px;border-top:1px solid var(--line)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+  .foot-brand{font-family:"Fraunces",serif;font-size:22px;font-weight:600}
+  .foot-brand span{color:var(--pine-2)}
+  .foot-contact{font-size:14px;color:var(--ink-soft);margin-top:10px}
+  .foot-contact a{color:var(--pine-2);text-decoration:none}
+  .disc{font-size:12px;color:var(--ink-soft);line-height:1.7}
+  .disc strong{color:var(--ink)}
+
+  /* ---------- Reveal animation ---------- */
+  .rv{opacity:1}
+  .js .rv{opacity:0;transform:translateY(34px);filter:blur(6px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+  .js .rv.in{opacity:1;transform:none;filter:none}
+
+  /* ---------- Mobile sticky CTA + hero reassurance ---------- */
+  .hero-reassure{margin-top:14px;font-size:13px;color:var(--ink-soft)}
+  .mobile-cta{position:fixed;left:0;right:0;bottom:0;z-index:65;display:none;justify-content:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--paper) 72%,rgba(248,247,243,0));transform:translateY(130%);transition:transform .5s var(--ease)}
+  .mobile-cta.show{transform:none}
+  .mobile-cta .btn{width:min(460px,100%);justify-content:center;box-shadow:0 12px 30px -8px rgba(30,61,49,.55)}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:900px){
+    .mobile-cta{display:flex}
+    .hero-grid,.tati-grid{grid-template-columns:1fr}
+    .hero-grid .portrait-shell{max-width:420px;margin-inline:auto;order:-1}
+    .pain-list,.steps,.vit-grid{grid-template-columns:1fr}
+    .steps{gap:14px}
+    .urg .card{grid-template-columns:1fr;text-align:left;gap:12px}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media(min-width:901px) and (max-width:1100px){
+    .pain-list{grid-template-columns:repeat(3,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .vit-grid{grid-template-columns:repeat(3,1fr)}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .rv{opacity:1;transform:none;filter:none;transition:none}
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#topo" class="brand">Descomplica <span>·</span> Direito do Servidor</a>
+    <div class="nav-links">
+      <a href="#caminho">O caminho</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#faq">Dúvidas</a>
+    </div>
+    <a href="#cursos" class="btn btn-primary">Descobrir
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow rv"><span class="dot"></span> Servidor público do Estado de Minas Gerais</span>
+      <h1 class="rv">O Estado nem sempre paga tudo o que é seu.</h1>
+      <p class="lead rv">Muito servidor de MG deixa de receber verbas a que tem direito — só por não saber que existem. Aqui você descobre o que pode ser seu, calcula quanto dá pra cobrar dos últimos 5 anos e aprende o caminho para pedir — começando de graça, por conta própria.</p>
+      <div class="hero-cta rv" id="heroCta">
+        <a href="#cursos" class="btn btn-primary">Descobrir o que pode ser meu
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+        <a href="#caminho" class="btn btn-ghost">Entender o caminho
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 5v14M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+      <p class="hero-reassure rv">Começa de graça, pelo requerimento. Os cursos têm 7 dias de garantia.</p>
+      <div class="hero-trust rv">
+        <span class="chip"><b>20 anos</b> de serviço público (Hemominas)</span>
+        <span class="chip"><b>Advogada</b> especialista em direito público</span>
+        <span class="chip">Decisão do <b>TJMG · Tema 94</b></span>
+      </div>
+    </div>
+    <div class="portrait-shell rv">
+      <div class="portrait">
+        <img src="identidade/foto_tati_hero.png" alt="Tati Abramo, advogada e servidora pública de Minas Gerais" />
+        <div class="portrait-tag">
+          <div class="nm">Tati Abramo</div>
+          <div class="rl">Advogada &amp; servidora pública de MG</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- PAIN -->
+<section class="pain" id="dor">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Você já desconfiou que o seu contracheque está incompleto?</h2>
+      <p class="lead">Não é falta de atenção sua. O acesso à informação dentro do serviço público é truncado — a regra existe, mas ninguém te explica em português.</p>
+    </div>
+    <div class="pain-list">
+      <div class="pain-item rv"><div class="k">A ajuda de custo</div><p>que some do seu pagamento justamente quando você entra de férias ou em licença remunerada.</p></div>
+      <div class="pain-item rv"><div class="k">A GRS</div><p>que você recebe todo mês, mas que não aparece refletida no seu 13º nem nas suas férias.</p></div>
+      <div class="pain-item rv"><div class="k">A progressão</div><p>que você cumpriu — interstício e avaliações — mas que o RH simplesmente nunca publicou.</p></div>
+    </div>
+    <p class="pain-note rv">E o tempo passa: o direito de cobrar os atrasados vai prescrevendo, uma parcela a cada mês. A boa notícia — dá pra virar esse jogo sem advogado e sem briga.</p>
+  </div>
+</section>
+
+<!-- TATI -->
+<section class="tati" id="tati">
+  <div class="wrap tati-grid">
+    <div class="portrait-shell rv">
+      <div class="portrait" style="aspect-ratio:4/4.4">
+        <img src="identidade/foto_tati_hero.png" alt="Tati Abramo" />
+      </div>
+    </div>
+    <div class="rv">
+      <h2 style="font-size:clamp(28px,4.2vw,46px);margin:0 0 18px">Quem te explica isso é uma colega de trabalho. Que também é advogada.</h2>
+      <p>Sou a Tati Abramo. Servidora pública de Minas Gerais há 20 anos, na Fundação Hemominas — e advogada especialista em direito público. Durante anos fui a pessoa que os colegas procuravam no corredor: “Tati, e a minha licença?”, “e a progressão que não saiu?”, “isso aqui é certo?”.</p>
+      <p>Percebi uma coisa: o desconhecimento custa caro pro servidor. Custa dinheiro e, às vezes, a carreira. Não sou um escritório olhando de fora, nem um colega achando que sabe. Sou as duas coisas — e foi por isso que criei o Descomplica.</p>
+      <div class="creds">
+        <span class="chip"><b>OAB</b></span>
+        <span class="chip"><b>20 anos</b> · Fundação Hemominas</span>
+        <span class="chip">Especialista em <b>Direito Público</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMINHO -->
+<section class="caminho" id="caminho">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Do “será que tenho direito?” até o dinheiro na conta — em 4 passos.</h2>
+      <p class="lead">Esse é o caminho que todo servidor pode percorrer. Você pode parar em qualquer etapa: muita coisa se resolve já no começo, de graça.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h3>Identifique o direito</h3><p>Entenda se a ajuda de custo, a GRS ou a progressão se aplicam ao seu caso — e o que o TJMG já decidiu.</p></div>
+      <div class="step rv"><div class="n">02</div><h3>Requerimento administrativo</h3><p>Um pedido formal ao seu órgão. Você mesmo faz, e o Estado é obrigado a responder em 30 dias.</p><span class="free">Gratuito</span></div>
+      <div class="step rv"><div class="n">03</div><h3>Se precisar, o Juizado</h3><p>Sem resposta ou com negativa, dá pra acionar o Juizado da Fazenda Pública. Até 20 salários, sem advogado.</p></div>
+      <div class="step rv"><div class="n">04</div><h3>Calcule o valor certo</h3><p>Com a planilha pronta, você chega ao valor dos últimos 5 anos já corrigido pelo fator do TJMG. Sem chute.</p></div>
+    </div>
+    <div class="caminho-cta rv">
+      <a href="#cursos" class="btn btn-primary" style="background:#F2EDE0;color:var(--pine)">Ver onde você está nesse caminho
+        <span class="ico" style="background:rgba(30,61,49,.12)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- VITRINE -->
+<section class="vit" id="cursos">
+  <div class="wrap">
+    <div class="head center rv">
+      <h2>Materiais que te levam pela mão — feitos por quem é servidora.</h2>
+      <p class="lead" style="margin-inline:auto">Cada curso reúne videoaulas, a planilha de cálculo e os modelos de requerimento prontos. Escolha pela sua situação.</p>
+    </div>
+    <div class="vit-grid">
+      <div class="course rv"><div class="shell" style="height:100%"><div class="card">
+        <div class="cap"><img src="capas/capa_apostila_ajuda_custo.png" alt="Curso Ajuda de Custo" /></div>
+        <div class="body">
+          <div class="who">Férias e licenças</div>
+          <h3>Ajuda de Custo</h3>
+          <p>O que o TJMG decidiu no IRDR Tema 94, quem tem direito e como cobrar os últimos 5 anos — com planilha inclusa.</p>
+          <ul class="incl"><li>Videoaulas no seu ritmo</li><li>Planilha de cálculo pronta</li><li>Modelos de requerimento prontos</li></ul>
+          <a href="https://pay.hotmart.com/H106324042A?off=26d11ocw" target="_blank" rel="noopener" class="btn btn-primary js-checkout" data-course="ajuda-de-custo">Conhecer o curso
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div></div></div>
+
+      <div class="course rv"><div class="shell" style="height:100%"><div class="card">
+        <div class="cap"><img src="capas/capa_apostila_grs.png" alt="Curso GRS" /></div>
+        <div class="body">
+          <div class="who">Profissionais da saúde</div>
+          <h3>GRS — Risco à Saúde</h3>
+          <p>Por que a gratificação entra na base do 13º e das férias, e como pedir o recálculo das diferenças.</p>
+          <ul class="incl"><li>Videoaulas no seu ritmo</li><li>Planilha de cálculo pronta</li><li>Modelos de requerimento prontos</li></ul>
+          <a href="https://go.hotmart.com/D106365419V" target="_blank" rel="noopener" class="btn btn-primary js-checkout" data-course="grs">Conhecer o curso
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div></div></div>
+
+      <div class="course rv"><div class="shell" style="height:100%"><div class="card">
+        <div class="cap"><img src="capas/capa_curso_progressao.png" alt="Curso Progressão e Promoção" /></div>
+        <div class="body">
+          <div class="who">Carreira travada</div>
+          <h3>Progressão &amp; Promoção</h3>
+          <p>Como funciona a progressão, o que fazer quando o RH não publica e como destravar — começando pelo requerimento.</p>
+          <ul class="incl"><li>Videoaulas no seu ritmo</li><li>Modelos de requerimento prontos</li><li>Passo a passo, do RH ao Juizado</li></ul>
+          <a href="https://go.hotmart.com/X106393838G" target="_blank" rel="noopener" class="btn btn-primary js-checkout" data-course="progressao">Conhecer o curso
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div></div></div>
+    </div>
+    <p class="vit-note rv"><b>7 dias de garantia</b> em todos os cursos: não gostou, devolução de 100%, sem perguntas. Acesso no seu ritmo, com certificado de conclusão e atualizações quando a lei ou o TJMG mudam.</p>
+  </div>
+</section>
+
+<!-- URGENCY -->
+<section class="urg" id="prazo">
+  <div class="wrap">
+    <div class="shell rv">
+      <div class="card">
+        <div class="clock">5</div>
+        <div>
+          <p class="urg-kicker">Prazo de 5 anos</p>
+          <h2>O tempo não está do seu lado — e isso não é frase de venda.</h2>
+          <p>Pela lei, você só pode cobrar os últimos 5 anos. Na prática, a cada mês que passa você ganha uma parcela nova lá na frente e <strong>perde uma parcela lá atrás, para sempre</strong>. E o valor não é o “seco” de anos atrás: o atrasado é atualizado pelo fator do TJMG, com juros. Quanto antes você entende a sua situação, maior o período que ainda dá pra cobrar.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="head center rv">
+      <h2>O que todo servidor pergunta antes de começar.</h2>
+    </div>
+    <div class="faq-list rv">
+      <details><summary>Preciso de advogado? <span class="plus">+</span></summary><div class="ans">Para causas de até 20 salários mínimos (cerca de R$ 30 mil em 2026), você pode agir sozinho, pela atermação do TJMG. Acima disso, o advogado passa a ser necessário.</div></details>
+      <details><summary>É seguro cobrar o Estado? <span class="plus">+</span></summary><div class="ans">É um direito seu, previsto na Constituição. O caminho começa pela via administrativa — gratuita e documentada — e está ancorado em decisões do próprio TJMG. Você não está “brigando”, está pedindo o que a lei já prevê.</div></details>
+      <details><summary>Quanto tempo demora? <span class="plus">+</span></summary><div class="ans">O requerimento administrativo tem prazo de resposta de 30 dias. No Juizado, depende do caso e da fila — os cursos te mostram o que esperar em cada etapa.</div></details>
+      <details><summary>Isso serve pro meu cargo? <span class="plus">+</span></summary><div class="ans">Os direitos cobertos valem para servidores estaduais de MG em geral (FHEMIG, Hemominas, FUNED, SES-MG, forças de segurança e outros). Cada curso explica exatamente quem tem direito.</div></details>
+      <details><summary>E se eu não tiver os documentos? <span class="plus">+</span></summary><div class="ans">Os cursos trazem a lista do que reunir — contracheques, ficha financeira, espelho de férias — e como conseguir cada um deles.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap">
+    <div class="shell rv">
+      <div class="card">
+        <h2>Comece descobrindo o que pode ser seu.</h2>
+        <p>Sem juridiquês, sem promessa fácil. Só o caminho claro, da servidora que também é advogada.</p>
+        <a href="#cursos" class="btn btn-primary">Descobrir o que pode ser meu
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-brand">Descomplica <span>·</span> Direito do Servidor MG</div>
+      <div class="foot-contact">
+        Tati Abramo · Advogada &amp; servidora pública de MG<br>
+        Instagram <a href="https://www.instagram.com/descomplicadireitoservidormg" target="_blank" rel="noopener">@descomplicadireitoservidormg</a> · <a href="mailto:descomplicadireitodoservidormg@gmail.com">e-mail</a>
+      </div>
+    </div>
+    <div class="disc">
+      <strong>Aviso.</strong> Material educativo e ferramentas de apoio. Não constitui consultoria jurídica individualizada; para o seu caso, consulte um advogado. Resultados de processos dependem de cada caso — nada é garantido.<br><br>
+      Base legal: Lei 869/1952, Lei 14.184/2002, Lei 22.257/2016, CF art. 5º/37–41 e IRDR Tema 94 do TJMG.
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky mobile CTA -->
+<div class="mobile-cta" id="mcta">
+  <a href="#cursos" class="btn btn-primary">Ver os cursos
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  </a>
+</div>
+
+<script>
+  // Sticky mobile CTA: show once the hero CTA scrolls out of view.
+  (function(){
+    const mcta=document.getElementById('mcta'), hc=document.getElementById('heroCta');
+    if(mcta && hc && 'IntersectionObserver' in window){
+      new IntersectionObserver(([e])=>{ mcta.classList.toggle('show', !e.isIntersecting); },{threshold:0}).observe(hc);
+    }
+  })();
+
+  // Scroll reveal — additive enhancement only; content is visible by default.
+  (function(){
+    const items = [...document.querySelectorAll('.rv')];
+    const revealAll = ()=> items.forEach(el=>el.classList.add('in'));
+    if(!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches){
+      revealAll(); return;
+    }
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    },{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+    items.forEach((el)=>{
+      const sib = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
+      el.style.transitionDelay = Math.min(sib,5)*70 + 'ms';
+      io.observe(el);
+    });
+    // Safety net: never let anything stay hidden.
+    setTimeout(revealAll, 2000);
+    window.addEventListener('load', ()=>setTimeout(revealAll, 1200));
+  })();
+</script>
+<script>
+  // Repassa a origem (anúncio) para o checkout da Hotmart via ?sck= e dispara eventos do Pixel.
+  (function(){
+    var p = new URLSearchParams(location.search);
+    var token = (p.get('utm_content') || p.get('sck') || p.get('utm_source') || 'site')
+                  .toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40) || 'site';
+    document.querySelectorAll('a.js-checkout').forEach(function(a){
+      try{
+        var u = new URL(a.href);
+        u.searchParams.set('sck', token); // aba SCK no painel de origem da Hotmart
+        ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
+          if(p.get(k)) u.searchParams.set(k, p.get(k));
+        });
+        a.href = u.toString();
+      }catch(e){}
+      a.addEventListener('click', function(){
+        if(window.fbq) fbq('track','InitiateCheckout',{content_name:a.dataset.course, source:token});
+      });
+    });
+    if(window.fbq) fbq('track','ViewContent');
+  })();
+</script>
+</body>
+</html>

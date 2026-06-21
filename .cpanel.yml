@@ -1,0 +1,12 @@
+---
+# Deploy da landing Descomplica Direito do Servidor MG (estática).
+# AJUSTE o DEPLOYPATH abaixo para o docroot do subdomínio/destino da Descomplica.
+# Ex. subdomínio na mesma conta:  $HOME/descomplica.seudominio.com.br
+# Ex. subpasta do domínio:        $HOME/public_html/descomplica
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/AJUSTAR_DOCROOT/
+    - /bin/mkdir -p $DEPLOYPATH/identidade $DEPLOYPATH/capas
+    - /bin/cp index.html $DEPLOYPATH
+    - /bin/cp identidade/foto_tati_hero.png $DEPLOYPATH/identidade/
+    - /bin/cp capas/capa_apostila_ajuda_custo.png capas/capa_apostila_grs.png capas/capa_curso_progressao.png $DEPLOYPATH/capas/
