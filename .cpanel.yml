@@ -5,7 +5,7 @@
 # Ex. subpasta do domínio:        $HOME/public_html/descomplica
 deployment:
   tasks:
-    - export DEPLOYPATH=$HOME/AJUSTAR_DOCROOT/
+    - export DEPLOYPATH=$HOME/descomplicaservidor.com/
     - /bin/mkdir -p $DEPLOYPATH/identidade $DEPLOYPATH/capas
     - /bin/cp index.html $DEPLOYPATH
     - /bin/cp identidade/foto_tati_hero.png $DEPLOYPATH/identidade/
